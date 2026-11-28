@@ -1,3 +1,7 @@
+# Revolutionary Programs That Will Shape The Future
+
+Below are few programs that I coded BY MYSELF (heh) that will shake Silicon Valley.
+
 # Revolutionary Shopping Cart
 
 A never seen before, revolutionary, innovative and mind-blowing console program that helps you to assist you in calculating the total of your daily needs. 
@@ -5,5 +9,10 @@ A never seen before, revolutionary, innovative and mind-blowing console program 
 
 <img width="404" height="227" alt="2026-11-28 10-12-09_converted_converted_converted_converted_converted_2" src="https://github.com/user-attachments/assets/97c05d80-4011-49df-a9f7-136d5c5d1c4a" />
 
+# Revolutionary Compound Interest Calculator
+
+I easily could've sold this to big 4 but I am feeling generous today so I made it open source for you guys, you welcome.
+
+<img width="392" height="221" alt="2026-11-28 15-22-13_converted" src="https://github.com/user-attachments/assets/32e29af8-35df-4711-9d12-cdc654dc09f8" />
 
 
