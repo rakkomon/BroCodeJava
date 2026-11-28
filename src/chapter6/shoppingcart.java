@@ -2,7 +2,7 @@ package chapter6;
 
 import java.util.Scanner;
 
-public class chapter6try {
+public class shoppingcart {
     public static void main(String[] args){
 
         Scanner scanner = new Scanner(System.in);
