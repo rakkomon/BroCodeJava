@@ -30,6 +30,13 @@ Brand new, state of art temperature converter.
 
 <img width="385" height="217" alt="2026-11-28 21-49-10_converted" src="https://github.com/user-attachments/assets/9a72e742-228b-42dc-927b-daf85e598bdf" />
 
+# Revolutionary Calculator
+
+Brand new, state of art calculator.
+
+<img width="405" height="228" alt="2026-11-29 06-48-10_converted" src="https://github.com/user-attachments/assets/f0c4559e-5367-4b0d-928a-1b7b3191b707" />
+
+
 
 
 
