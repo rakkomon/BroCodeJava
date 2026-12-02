@@ -36,6 +36,11 @@ Brand new, state of art calculator.
 
 <img width="405" height="228" alt="2026-11-29 06-48-10_converted" src="https://github.com/user-attachments/assets/f0c4559e-5367-4b0d-928a-1b7b3191b707" />
 
+# Day Guessing Game
+
+Atlus got nothing on me.
+
+<img width="407" height="229" alt="2026-12-02 13-24-17_converted" src="https://github.com/user-attachments/assets/1895440b-3c37-4e21-842a-6b688d3c1e5a" />
 
 
 
