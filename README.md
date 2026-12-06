@@ -8,7 +8,7 @@ Below are few programs that I coded BY MYSELF (heh) that will shake Silicon Vall
 
 A never seen before, revolutionary, innovative and mind-blowing console program that helps you to assist you in calculating the total of your daily needs. 
 
-(![shoppingcart.gif](src/docs/shoppingcart.gif))
+![shoppingcart.gif](src/docs/shoppingcart.gif)
 
 # Revolutionary Compound Interest Calculator
 
