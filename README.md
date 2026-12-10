@@ -40,6 +40,12 @@ Atlus got nothing on me.
 
 ![dayguessing.gif](src/docs/dayguessing.gif)
 
+# Countdown Calculator
+
+Shoutout to Chiikawa
+
+![countdowncalc.gif](src/docs/countdowncalc.gif)
+
 
 
 
