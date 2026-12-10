@@ -46,6 +46,12 @@ Shoutout to Chiikawa
 
 ![countdowncalc.gif](src/docs/countdowncalc.gif)
 
+# Matrix Symbol Generator
+
+I don't even know how to describe this
+
+![matrixsymbol.gif](src/docs/matrixsymbol.gif)
+
 
 
 
