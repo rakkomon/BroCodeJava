@@ -52,6 +52,12 @@ I don't even know how to describe this
 
 ![matrixsymbol.gif](src/docs/matrixsymbol.gif)
 
+# Age Check
+
+Hope you get your Chiikawa
+
+![agecheck.gif](src/docs/agecheck.gif)
+
 
 
 
